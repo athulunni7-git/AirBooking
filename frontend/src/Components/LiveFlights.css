@@ -1,0 +1,283 @@
+.lf-page {
+    min-height: 100vh;
+    background: #F5EFE6;
+    padding: 40px 20px;
+}
+
+.lf-container {
+    max-width: 1450px;
+    margin: auto;
+}
+
+/* Header */
+
+.lf-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.lf-label {
+    color: #E76F51;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.lf-header h2 {
+    color: #30243A;
+    font-size: 30px;
+    font-weight: 700;
+    margin: 9px 0;
+}
+
+.lf-header p {
+    color: #817786;
+    font-size: 14px;
+    margin: 0;
+}
+
+.lf-refresh-btn {
+    background: #E76F51;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.lf-refresh-btn:hover {
+    background: #cf5c41;
+    transform: translateY(-2px);
+}
+
+.lf-refresh-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Summary Cards */
+
+.lf-summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.lf-summary-card {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    border: 1px solid #e9e1d9;
+    box-shadow: 0 4px 15px rgba(48, 36, 58, 0.04);
+}
+
+.lf-summary-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 11px;
+    background: #fff0e9;
+    color: #E76F51;
+    font-size: 22px;
+}
+
+.lf-ground-icon {
+    background: #fff3d8;
+    color: #9a701d;
+}
+
+.lf-air-icon {
+    background: #e9f1e9;
+    color: #527653;
+}
+
+.lf-summary-card span {
+    color: #938b96;
+    font-size: 12px;
+}
+
+.lf-summary-card h3 {
+    color: #30243A;
+    font-size: 25px;
+    font-weight: 700;
+    margin: 4px 0 0;
+}
+
+/* Main Card */
+
+.lf-card {
+    background: white;
+    border-radius: 14px;
+    border: 1px solid #e9e1d9;
+    box-shadow: 0 5px 20px rgba(48, 36, 58, 0.06);
+    overflow: hidden;
+}
+
+.lf-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 23px 25px;
+    border-bottom: 1px solid #eee8e2;
+}
+
+.lf-card-header h5 {
+    color: #30243A;
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.lf-card-header p {
+    color: #938b96;
+    font-size: 13px;
+    margin: 0;
+}
+
+/* Live Badge */
+
+.lf-live-badge {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    background: #e9f1e9;
+    color: #527653;
+    padding: 8px 13px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.lf-live-dot {
+    width: 7px;
+    height: 7px;
+    background: #527653;
+    border-radius: 50%;
+}
+
+/* Table */
+
+.lf-table {
+    width: 100%;
+    border-collapse: collapse;
+    white-space: nowrap;
+}
+
+.lf-table thead {
+    background: #faf7f3;
+}
+
+.lf-table th {
+    color: #776d7d;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    padding: 17px 16px;
+    border-bottom: 1px solid #eee8e2;
+}
+
+.lf-table td {
+    color: #493f4e;
+    font-size: 13px;
+    padding: 17px 16px;
+    border-bottom: 1px solid #f1ece7;
+    vertical-align: middle;
+}
+
+.lf-table tbody tr:hover {
+    background: #fdfaf7;
+}
+
+.lf-callsign {
+    color: #30243A !important;
+    font-weight: 700;
+}
+
+/* Aircraft Status */
+
+.lf-ground-badge,
+.lf-airborne-badge {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.lf-ground-badge {
+    background: #fff3d8;
+    color: #9a701d;
+}
+
+.lf-airborne-badge {
+    background: #e9f1e9;
+    color: #527653;
+}
+
+/* Loading and Empty State */
+
+.lf-message {
+    text-align: center;
+    padding: 45px !important;
+    color: #938b96 !important;
+    font-size: 14px !important;
+}
+
+/* Footer */
+
+.lf-footer-note {
+    color: #938b96;
+    font-size: 12px;
+    margin-top: 16px;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+    .lf-page {
+        padding: 25px 12px;
+    }
+
+    .lf-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .lf-header h2 {
+        font-size: 25px;
+    }
+
+    .lf-refresh-btn {
+        width: 100%;
+    }
+
+    .lf-summary {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .lf-card-header {
+        padding: 18px;
+    }
+
+    .lf-table th,
+    .lf-table td {
+        padding: 13px;
+    }
+
+}

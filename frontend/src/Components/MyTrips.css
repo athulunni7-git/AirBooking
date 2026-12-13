@@ -1,0 +1,152 @@
+.mytrips-page {
+    min-height: 80vh;
+    background-color: #F5EFE6;
+    max-width: 1100px;
+}
+
+.mytrips-header {
+    border-left: 5px solid #E76F51;
+    padding-left: 20px;
+}
+
+.mytrip-heading {
+    color: #30243A;
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.mytrip-subheading {
+    color: #786F7D;
+    font-size: 15px;
+    margin-bottom: 0;
+}
+
+/* Trip Card */
+
+.trip-card-professional {
+    background: #FFFFFF;
+    border: 1px solid #E9E1D9;
+    border-radius: 14px;
+    padding: 26px 30px;
+    margin-bottom: 22px;
+    box-shadow: 0 5px 18px rgba(48, 36, 58, 0.06);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.trip-card-professional:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 9px 24px rgba(48, 36, 58, 0.10);
+}
+
+/* Top Section */
+
+.trip-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.flight-no {
+    color: #30243A;
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.route {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    color: #49334F;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.route-line {
+    color: #E76F51;
+    font-size: 20px;
+}
+
+/* Payment Status */
+
+.status-paid,
+.status-pending {
+    display: inline-block;
+    padding: 7px 16px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.status-paid {
+    background-color: #E5EEE5;
+    color: #526F55;
+}
+
+.status-pending {
+    background-color: #FFF1D5;
+    color: #9B6B18;
+}
+
+/* Divider */
+
+.trip-divider {
+    height: 1px;
+    background-color: #EEE7E0;
+    margin: 22px 0;
+}
+
+/* Trip Details */
+
+.trip-details {
+    display: flex;
+    gap: 90px;
+}
+
+.trip-details small {
+    display: block;
+    color: #8A808D;
+    font-size: 13px;
+    margin-bottom: 7px;
+}
+
+.trip-details p {
+    color: #30243A;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 0;
+}
+
+/* Responsive */
+
+@media (max-width: 576px) {
+
+    .mytrips-page {
+        padding-top: 30px !important;
+    }
+
+    .mytrip-heading {
+        font-size: 27px;
+    }
+
+    .trip-card-professional {
+        padding: 20px;
+    }
+
+    .trip-top {
+        align-items: flex-start;
+    }
+
+    .route {
+        flex-wrap: wrap;
+        gap: 10px;
+        font-size: 15px;
+    }
+
+    .trip-details {
+        gap: 40px;
+    }
+
+}

@@ -1,0 +1,246 @@
+.booking-page {
+    min-height: 100vh;
+    background: #F5EFE6;
+    padding: 55px 20px;
+    color: #30243A;
+}
+
+.booking-container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* Heading */
+
+.booking-heading {
+    margin-bottom: 35px;
+}
+
+.booking-heading span {
+    color: #E76F51;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.booking-heading h2 {
+    font-size: 34px;
+    font-weight: 700;
+    color: #30243A;
+    margin: 10px 0;
+}
+
+.booking-heading p {
+    color: #817887;
+}
+
+/* Flight Card */
+
+.booking-flight-card {
+    background: #FFFFFF;
+    border: 1px solid #EAE1D8;
+    border-radius: 14px;
+    padding: 28px;
+    height: 100%;
+    box-shadow: 0 5px 20px rgba(48, 36, 58, 0.04);
+}
+
+.booking-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 22px;
+    border-bottom: 1px solid #F0EAE5;
+}
+
+.booking-label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #A49AA6;
+}
+
+.booking-card-header h3 {
+    font-size: 23px;
+    font-weight: 700;
+    color: #30243A;
+    margin-top: 8px;
+}
+
+.booking-status {
+    background: #E8EFE8;
+    color: #526B56;
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Route */
+
+.booking-route {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 10px;
+}
+
+.booking-route span {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #A49AA6;
+}
+
+.booking-route h4 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #30243A;
+    margin-top: 8px;
+}
+
+.booking-destination {
+    text-align: right;
+}
+
+.booking-plane {
+    font-size: 28px;
+    color: #E76F51;
+}
+
+/* Flight Information */
+
+.booking-info {
+    display: flex;
+    justify-content: space-between;
+    background: #FAF7F3;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.booking-info div {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.booking-info span {
+    font-size: 12px;
+    color: #918793;
+}
+
+.booking-info strong {
+    font-size: 19px;
+    color: #49334F;
+}
+
+/* Booking Form */
+
+.booking-form-card {
+    background: #FFFFFF;
+    border: 1px solid #EAE1D8;
+    border-radius: 14px;
+    padding: 28px;
+    box-shadow: 0 5px 20px rgba(48, 36, 58, 0.04);
+}
+
+.booking-form-heading h3 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #30243A;
+}
+
+.booking-form-heading p {
+    font-size: 13px;
+    color: #918793;
+    margin-bottom: 28px;
+}
+
+.booking-input-group {
+    margin-bottom: 25px;
+}
+
+.booking-input-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: #49334F;
+    margin-bottom: 10px;
+}
+
+.booking-input-group input {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #E5DDE5;
+    border-radius: 8px;
+    outline: none;
+    background: #FFFEFC;
+    color: #30243A;
+}
+
+.booking-input-group input:focus {
+    border-color: #E76F51;
+    box-shadow: 0 0 0 3px rgba(231, 111, 81, 0.12);
+}
+
+/* Payment Information */
+
+.booking-payment-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #F5EFE6;
+    padding: 14px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    font-size: 13px;
+}
+
+.booking-payment-info span {
+    color: #817887;
+}
+
+.booking-payment-info strong {
+    color: #526B56;
+}
+
+/* Button */
+
+.confirm-booking-btn {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    background: #E76F51;
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.confirm-booking-btn:hover {
+    background: #CF5C40;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+    .booking-page {
+        padding: 35px 15px;
+    }
+
+    .booking-heading h2 {
+        font-size: 28px;
+    }
+
+    .booking-flight-card,
+    .booking-form-card {
+        padding: 20px;
+    }
+
+    .booking-route h4 {
+        font-size: 17px;
+    }
+
+}

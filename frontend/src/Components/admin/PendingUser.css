@@ -1,0 +1,264 @@
+.pending-page {
+    min-height: 100vh;
+    background: #F5EFE6;
+    padding: 45px 20px;
+    color: #30243A;
+}
+
+.pending-container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Header */
+
+.pending-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.pending-subtitle {
+    color: #E76F51;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.pending-header h2 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #30243A;
+    margin: 10px 0;
+}
+
+.pending-header p {
+    color: #817887;
+    font-size: 14px;
+    margin: 0;
+}
+
+.pending-count-box {
+    background: #FFFFFF;
+    border: 1px solid #EAE1D8;
+    border-radius: 12px;
+    padding: 17px 25px;
+    min-width: 150px;
+    text-align: center;
+}
+
+.pending-count-box span {
+    color: #918793;
+    font-size: 12px;
+}
+
+.pending-count-box h3 {
+    color: #E76F51;
+    font-size: 27px;
+    font-weight: 700;
+    margin: 5px 0 0;
+}
+
+/* Main Section */
+
+.pending-section {
+    background: #FFFFFF;
+    border: 1px solid #EAE1D8;
+    border-radius: 15px;
+    padding: 28px;
+}
+
+.pending-section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 28px;
+}
+
+.pending-section-heading h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #30243A;
+    margin-bottom: 6px;
+}
+
+.pending-section-heading p {
+    color: #918793;
+    font-size: 13px;
+    margin: 0;
+}
+
+.pending-total {
+    background: #F5EFE6;
+    color: #49334F;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* User Card */
+
+.pending-user-card {
+    height: 100%;
+    padding: 22px;
+    border: 1px solid #EAE1D8;
+    border-radius: 12px;
+    background: #FFFEFC;
+    transition: 0.25s;
+}
+
+.pending-user-card:hover {
+    transform: translateY(-4px);
+    border-color: #E7B2A3;
+    box-shadow: 0 9px 22px rgba(48, 36, 58, 0.07);
+}
+
+.pending-user-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.pending-user-avatar {
+    width: 48px;
+    height: 48px;
+    background: #EDE5ED;
+    color: #49334F;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.pending-badge {
+    background: #FBF1D9;
+    color: #A77B25;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.pending-user-info h4 {
+    color: #30243A;
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 7px;
+    word-break: break-word;
+}
+
+.pending-user-info p {
+    color: #918793;
+    font-size: 13px;
+    margin: 0;
+    word-break: break-word;
+}
+
+.pending-user-divider {
+    border-top: 1px solid #F0EAE5;
+    margin: 22px 0;
+}
+
+/* Buttons */
+
+.pending-user-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.pending-user-actions button {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.approve-btn {
+    background: #E8EFE8;
+    color: #526B56;
+}
+
+.approve-btn:hover {
+    background: #78917A;
+    color: #FFFFFF;
+}
+
+.reject-btn {
+    background: #FCECE7;
+    color: #C65B43;
+}
+
+.reject-btn:hover {
+    background: #E76F51;
+    color: #FFFFFF;
+}
+
+/* Empty State */
+
+.pending-empty {
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.empty-icon {
+    width: 65px;
+    height: 65px;
+    background: #E8EFE8;
+    color: #526B56;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    margin: 0 auto 20px;
+}
+
+.pending-empty h3 {
+    color: #30243A;
+    font-size: 21px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.pending-empty p {
+    color: #918793;
+    font-size: 13px;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+    .pending-page {
+        padding: 30px 15px;
+    }
+
+    .pending-header {
+        align-items: flex-start;
+        gap: 20px;
+        flex-direction: column;
+    }
+
+    .pending-header h2 {
+        font-size: 27px;
+    }
+
+    .pending-section {
+        padding: 20px;
+    }
+
+    .pending-section-heading {
+        align-items: flex-start;
+        gap: 12px;
+        flex-direction: column;
+    }
+
+}

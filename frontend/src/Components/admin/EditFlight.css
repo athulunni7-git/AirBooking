@@ -1,0 +1,209 @@
+.ef-page {
+    min-height: 100vh;
+    background: #F5EFE6;
+    padding: 40px 20px 60px;
+}
+
+.ef-container {
+    max-width: 850px;
+    margin: auto;
+}
+
+/* Header */
+
+.ef-header {
+    margin-bottom: 25px;
+}
+
+.ef-label {
+    color: #E76F51;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.ef-header h2 {
+    color: #30243A;
+    font-size: 30px;
+    font-weight: 700;
+    margin: 9px 0;
+}
+
+.ef-header p {
+    color: #817786;
+    margin: 0;
+    font-size: 14px;
+}
+
+/* Form Card */
+
+.ef-card {
+    background: white;
+    border-radius: 15px;
+    border: 1px solid #e9e1d9;
+    box-shadow: 0 5px 25px rgba(48, 36, 58, 0.06);
+    overflow: hidden;
+}
+
+.ef-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 23px 28px;
+    border-bottom: 1px solid #eee8e2;
+}
+
+.ef-card-header h5 {
+    color: #30243A;
+    font-weight: 700;
+    font-size: 19px;
+    margin-bottom: 5px;
+}
+
+.ef-card-header p {
+    color: #938b96;
+    font-size: 13px;
+    margin: 0;
+}
+
+.ef-flight-id {
+    background: #F5EFE6;
+    color: #49334F;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* Form Body */
+
+.ef-form-body {
+    padding: 28px;
+}
+
+.ef-section-title {
+    color: #49334F;
+    font-size: 14px;
+    font-weight: 700;
+    padding-bottom: 12px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #eee8e2;
+}
+
+.ef-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.ef-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.ef-field label {
+    color: #49334F;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.ef-field input,
+.ef-field select {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #e5ddd6;
+    border-radius: 8px;
+    background: #fff;
+    color: #30243A;
+    font-size: 14px;
+    outline: none;
+    transition: 0.2s;
+}
+
+.ef-field input:focus,
+.ef-field select:focus {
+    border-color: #E76F51;
+    box-shadow: 0 0 0 3px rgba(231, 111, 81, 0.12);
+}
+
+/* Footer Buttons */
+
+.ef-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    padding: 20px 28px;
+    background: #faf7f3;
+    border-top: 1px solid #eee8e2;
+}
+
+.ef-cancel-btn,
+.ef-update-btn {
+    padding: 11px 22px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.ef-cancel-btn {
+    background: white;
+    color: #49334F;
+    border: 1px solid #dcd2df;
+}
+
+.ef-cancel-btn:hover {
+    background: #f0eaf1;
+}
+
+.ef-update-btn {
+    background: #E76F51;
+    color: white;
+    border: none;
+}
+
+.ef-update-btn:hover {
+    background: #cf5c41;
+    transform: translateY(-1px);
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+
+    .ef-page {
+        padding: 25px 12px;
+    }
+
+    .ef-header h2 {
+        font-size: 25px;
+    }
+
+    .ef-card-header {
+        padding: 18px;
+        gap: 10px;
+    }
+
+    .ef-form-body {
+        padding: 20px;
+    }
+
+    .ef-form-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .ef-footer {
+        padding: 16px 20px;
+    }
+
+    .ef-cancel-btn,
+    .ef-update-btn {
+        flex: 1;
+        padding: 11px 10px;
+    }
+
+}

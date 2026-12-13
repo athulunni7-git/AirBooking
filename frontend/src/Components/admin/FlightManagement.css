@@ -1,0 +1,261 @@
+.fm-page {
+    min-height: 100vh;
+    background: #F5EFE6;
+    padding: 40px 20px;
+}
+
+.fm-container {
+    max-width: 1400px;
+    margin: auto;
+}
+
+/* Header */
+
+.fm-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.fm-label {
+    color: #E76F51;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.fm-header h2 {
+    color: #30243A;
+    font-size: 30px;
+    font-weight: 700;
+    margin: 8px 0;
+}
+
+.fm-header p {
+    color: #817786;
+    margin: 0;
+}
+
+.fm-add-btn {
+    background: #E76F51;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 9px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.fm-add-btn:hover {
+    background: #cf5c41;
+    transform: translateY(-2px);
+}
+
+/* Main Card */
+
+.fm-card {
+    background: white;
+    border-radius: 14px;
+    border: 1px solid #e9e1d9;
+    box-shadow: 0 5px 20px rgba(48, 36, 58, 0.06);
+    overflow: hidden;
+}
+
+.fm-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 23px 25px;
+    border-bottom: 1px solid #eee8e2;
+}
+
+.fm-card-header h5 {
+    color: #30243A;
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.fm-card-header p {
+    color: #938b96;
+    font-size: 13px;
+    margin: 0;
+}
+
+.fm-count {
+    background: #F5EFE6;
+    color: #49334F;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* Table */
+
+.fm-table {
+    width: 100%;
+    border-collapse: collapse;
+    white-space: nowrap;
+}
+
+.fm-table thead {
+    background: #faf7f3;
+}
+
+.fm-table th {
+    color: #776d7d;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 17px 18px;
+    border-bottom: 1px solid #eee8e2;
+}
+
+.fm-table td {
+    color: #493f4e;
+    font-size: 14px;
+    padding: 18px;
+    border-bottom: 1px solid #f1ece7;
+    vertical-align: middle;
+}
+
+.fm-table tbody tr:hover {
+    background: #fdfaf7;
+}
+
+.fm-id {
+    color: #938b96 !important;
+    font-weight: 600;
+}
+
+.fm-flight-number {
+    color: #30243A !important;
+    font-weight: 700;
+}
+
+.fm-price {
+    color: #49334F !important;
+    font-weight: 700;
+}
+
+/* Status */
+
+.fm-status-select {
+    padding: 7px 10px;
+    border-radius: 7px;
+    border: 1px solid transparent;
+    font-size: 12px;
+    font-weight: 600;
+    outline: none;
+    cursor: pointer;
+}
+
+.status-ontime {
+    background: #e9f1e9;
+    color: #527653;
+    border-color: #d6e5d6;
+}
+
+.status-delayed {
+    background: #fff3d8;
+    color: #9a701d;
+    border-color: #f3dfad;
+}
+
+.status-cancelled {
+    background: #fbe9e5;
+    color: #bd5543;
+    border-color: #f2d1c9;
+}
+
+.fm-status-select:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.fm-updating {
+    display: block;
+    color: #938b96;
+    font-size: 11px;
+    margin-top: 5px;
+}
+
+/* Actions */
+
+.fm-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.fm-edit-btn,
+.fm-delete-btn {
+    border: none;
+    padding: 8px 13px;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.fm-edit-btn {
+    background: #49334F;
+    color: white;
+}
+
+.fm-edit-btn:hover {
+    background: #30243A;
+}
+
+.fm-delete-btn {
+    background: #fbe9e5;
+    color: #bd5543;
+}
+
+.fm-delete-btn:hover {
+    background: #E76F51;
+    color: white;
+}
+
+/* Empty State */
+
+.fm-empty {
+    text-align: center;
+    padding: 45px !important;
+    color: #938b96 !important;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+    .fm-page {
+        padding: 25px 12px;
+    }
+
+    .fm-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .fm-header h2 {
+        font-size: 25px;
+    }
+
+    .fm-add-btn {
+        width: 100%;
+    }
+
+    .fm-card-header {
+        padding: 18px;
+    }
+
+    .fm-table th,
+    .fm-table td {
+        padding: 13px;
+    }
+
+}
